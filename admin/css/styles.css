@@ -1,0 +1,20 @@
+#header{
+  background: #555555;
+  color: whitesmoke;
+  padding: 20px;
+}
+#login_section{
+  margin-top: 35px;
+}
+#login_form{
+  border: 1px solid black;
+  padding: px;
+  background: gray;
+}
+#card_row{
+  margin-left: 25px;
+}
+#background
+{
+  color: aqua;
+}
